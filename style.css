@@ -1,0 +1,637 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    /* border: 5px solid blueviolet; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#circle{
+    height: 400px;
+    width: 350px;
+    /* border: 2px solid red; */
+    border-radius: 30px;
+    background: #dcdcfa;
+    background: linear-gradient(30deg, rgba(220, 220, 250, 1) 0%, rgba(255, 255, 255, 1) 58%, rgba(235, 235, 255, 1) 100%);
+}
+#circle img{
+    margin-top: 48px;
+    margin-left: 50px;
+}
+#top{
+    height: 14%;
+    width: 100%;
+    background: #2d3aec;
+    background: linear-gradient(90deg, rgba(89, 98, 243, 1) 0%, rgba(192, 207, 250, 1) 50%, rgba(162, 145, 249, 1) 100%);
+    border-radius:30px 30px 0px 0px ;
+}
+#mini-circle{
+    height: 100%;
+    width: 130px;
+    margin-left: 17px;
+    border-radius: 30px 0px 0px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.mini-circle{
+    height: 20px;
+    width: 20px;
+    background-color: white;
+    border-radius: 50%;
+}
+
+/* ---RECTANGLE--------------------------------------------------------------------------------------- */
+
+#rectangle{
+    height: 230px;
+    width: 350px;
+    border-radius: 30px;
+    background: #6A6DF5;
+    background: linear-gradient(27deg, rgba(106, 109, 245, 1) 46%, rgba(255, 255, 255, 1) 100%);
+    position: absolute;
+    top: 5%;
+    right: 17%;
+}
+#crcl-1{
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    background-color: white;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+#crcl-2{
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.719);
+    border: 1px solid rgb(230, 230, 230);
+    margin-top: -45px;
+    margin-left: 60px;
+    z-index: 10;
+}
+#rectangle-4{
+    height: 21px;
+    width: 90%;
+    /* border: 1px solid black; */
+    margin-top: 57px;
+    margin-left: 18px;
+    display: flex;
+    justify-content: space-between;
+}
+.rect-4{
+    height: 100%;
+    width:68px ;
+    background-color:#3A3FEF;
+    border-radius: 4px;
+}
+#rect-end1{
+    height: 10px;
+    width: 68px;
+    background-color: #B0B1FA;
+    margin-top: 20px;
+    margin-left: 20px;
+    border-radius: 3px;
+}
+#rect-end2{
+    height: 10px;
+    width: 40px;
+    background-color: #B0B1FA;
+    margin-top: -10px;
+    margin-left: 105px;
+    border-radius: 3px;
+}
+
+/* -----MINI SQUARE--------------------------------------------------------------------------------------- */
+
+#square-4{
+    height: 25px;
+    width: 140px;
+    /* border: 1px solid red; */
+    position: absolute;
+    top:10%;
+    left:39.4%;
+    display: flex;
+    justify-content: space-between;
+}
+.square-4{
+    height: 100%;
+    width: 25px;
+    background-color:#52585fbe;
+    border-radius: 4px;
+}
+
+/* ----HOUSE------------------------------------------------------------------------------------- */
+
+#house{
+    height: 220px;
+    width: 220px;
+    /* border: 2px solid red; */
+    border-radius: 30px;
+    background-color:#F7F6FD;
+    position: absolute;
+    left: 24%;
+    bottom: 2%;
+    img{
+        margin-top: 40px;
+        margin-left: 20px;
+    }
+}
+
+/* --RIGHT----------------------------------------------------------------------------------- */
+
+#right{
+    height: 240px;
+    width: 190px;
+    /* background-color: #dcdcfa; */
+    background: #F1EFFE;
+    background: linear-gradient(0deg, rgba(241, 239, 254, 1) 0%, rgba(199, 200, 247, 1) 100%);
+    border-radius: 15px;
+    position: absolute;
+    right: 19%;
+    bottom: 18%;
+}
+#blank{
+    height: 88px;
+    width: 40px;
+    background-color: #ffF;
+    position: absolute;
+    right: 18%;
+    top: 41%;
+    rotate: 140deg;
+}
+#box{
+    height: 160px;
+    width: 150px;
+    /* border: 1px solid red; */
+    margin-top: 32%;
+    margin-left: 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+#line1{
+    height: 25px;
+    width: 70%;
+    background-color:#b5b9f071 ;
+    
+}
+#color-1{
+    height: 100%;
+    width: 55%;
+    background-color:#b5b9f0 ;
+}
+#line2{
+    height: 25px;
+    width: 100%;
+    background-color:#b5b9f071;
+}
+#color-2{
+    height: 100%;
+    width: 39%;
+    background-color:rgba(101, 8, 145, 0.61);
+}
+#line3{
+    height: 25px;
+    width: 75%;
+    background-color: #b5b9f071;
+}
+#color-3{
+    height: 100%;
+    width: 54%;
+    background-color:rgba(71, 71, 223, 0.671);
+}
+#line4{
+    height: 25px;
+    width: 60%;
+    background-color:#b5b9f071;
+}
+#color-4{
+    height: 100%;
+    width: 67%;
+    background-color:#535355 ;
+}
+
+/* ----END-SQUARE----------------------------------------------------------------- */
+
+#square-container{
+height: 80px;
+width: 450px;
+/* border: 2px solid red; */
+position: absolute;
+bottom: 2%;
+left: 43%;
+display: flex;
+justify-content: space-between;
+}
+#sqr-1{
+    height: 100%;
+    width: 80px;
+    background-color:#70757F;
+    border-radius: 10px;
+}
+#border{
+    height: 70%;
+    width: 70%;
+    border-radius: 50%;
+    border:2px solid white ;
+    margin-top: 13px;
+    margin-left: 12px;
+    i{
+        color: white;
+        font-size: 40px;
+        margin-top: 5px;
+    }
+}
+#sqr-2{
+    height: 100%;
+    width: 80px;
+    background-color:#a183e7d8;
+    border-radius: 10px;
+}
+#sqr-3{
+    height: 100%;
+    width: 80px;
+    background-color:#6775f2cc;
+    border-radius: 10px;
+}
+#sqr-4{
+    height: 100%;
+    width: 80px;
+    background-color:#CCD1FA;
+    border-radius: 10px;
+}
+
+/* ----LOCATION------------------------------------------------------------------------------ */
+
+#location img{
+    height: 130px;
+    position: absolute;
+    left: 28%;
+    top: 8%;
+}
+
+/* ------LAYER--3--------------------------------------------------------------------------------- */
+
+#layer-3 img{
+ position: absolute;
+ left: 18%;
+ top: 27%;
+}
+
+/* #demo{
+    height: 100px;
+    width: 100px;
+    background-color: #2d3aec;
+    opacity: 0.2;
+    border-radius: 13px;
+    position:absolute;
+    top: 3%;
+    left: 5%;
+    rotate: 47deg;
+}
+#demo2{
+    height: 100px;
+    width: 100px;
+    background-color: #b91be9;
+    opacity: 0.2;
+    border-radius: 13px;
+    position:absolute;
+    top: 9%;
+    left: 5%;
+    rotate: 47deg;
+}
+#demo3{
+    height: 100px;
+    width: 100px;
+    background-color: #989ef7;
+    opacity: 0.2;
+    border-radius: 13px;
+    position:absolute;
+    top:15%;
+    left: 5%;
+    rotate: 47deg;
+} */
+
+
+@media screen and (max-width:428px) {
+
+body{
+    height: 100vh;
+    width: 100vw;
+    /* border: 5px solid blueviolet; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#circle{
+    height: 230px;
+    width: 200px;
+    /* border: 2px solid red; */
+    border-radius: 30px;
+    background: #dcdcfa;
+    background: linear-gradient(30deg, rgba(220, 220, 250, 1) 0%, rgba(255, 255, 255, 1) 58%, rgba(235, 235, 255, 1) 100%);
+}
+#circle img{
+    height: 150px;
+    width: 150px;
+    margin-top: 24px;
+    margin-left: 25px;
+}
+#top{
+    height: 19%;
+    width: 100%;
+    background: #2d3aec;
+    background: linear-gradient(90deg, rgba(89, 98, 243, 1) 0%, rgba(192, 207, 250, 1) 50%, rgba(162, 145, 249, 1) 100%);
+    border-radius:30px 30px 0px 0px ;
+}
+#mini-circle{
+    height: 100%;
+    width: 100px;
+    margin-left: 2px;
+    border-radius: 30px 0px 0px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.mini-circle{
+    height: 20px;
+    width: 20px;
+    background-color: white;
+    border-radius: 50%;
+}
+
+/* ---RECTANGLE--------------------------------------------------------------------------------------- */
+
+#rectangle{
+    /* display: none; */
+    height: 120px;
+    width: 200px;
+    border-radius: 20px;
+    background: #6A6DF5;
+    background: linear-gradient(27deg, rgba(106, 109, 245, 1) 46%, rgba(255, 255, 255, 1) 100%);
+    position: absolute;
+    top: 18%;
+    right: 2%;
+}
+#crcl-1{
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+    background-color: white;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+#crcl-2{
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.719);
+    border: 1px solid rgb(230, 230, 230);
+    margin-top: -25px;
+    margin-left: 44px;
+    z-index: 10;
+}
+#rectangle-4{
+    height: 15px;
+    width: 80%;
+    /* border: 1px solid black; */
+    margin-top: 26px;
+    margin-left: 18px;
+    display: flex;
+    justify-content: space-between;
+}
+.rect-4{
+    height: 100%;
+    width:30px ;
+    background-color:#3A3FEF;
+    border-radius: 4px;
+}
+#rect-end1{
+    height: 10px;
+    width: 42px;
+    background-color: #B0B1FA;
+    margin-top: 20px;
+    margin-left: 20px;
+    border-radius: 3px;
+}
+#rect-end2{
+    height: 10px;
+    width: 20px;
+    background-color: #B0B1FA;
+    margin-top: -10px;
+    margin-left: 70px;
+    border-radius: 3px;
+}
+
+/* -----MINI SQUARE--------------------------------------------------------------------------------------- */
+
+#square-4{
+    height: 25px;
+    width: 140px;
+    /* border: 1px solid red; */
+    position: absolute;
+    top:13%;
+    left:55%;
+    display: flex;
+    justify-content: space-between;
+}
+.square-4{
+    height: 100%;
+    width: 25px;
+    background-color:#52585fbe;
+    border-radius: 4px;
+}
+
+/* ----HOUSE------------------------------------------------------------------------------------- */
+
+#house{
+    height: 170px;
+    width: 190px;
+    /* border: 2px solid red; */
+    border-radius: 30px;
+    background-color:#F7F6FD;
+    position: absolute;
+    left: 2%;
+    bottom:12%;
+    img{
+        margin-top:10px;
+        margin-left:0px;
+    }
+}
+
+/* --RIGHT----------------------------------------------------------------------------------- */
+
+#right{
+    display: none;
+    height: 240px;
+    width: 100px;
+    /* background-color: #dcdcfa; */
+    background: #F1EFFE;
+    background: linear-gradient(0deg, rgba(241, 239, 254, 1) 0%, rgba(199, 200, 247, 1) 100%);
+    border-radius: 15px;
+    position: absolute;
+    right: 19%;
+    bottom: 18%;
+}
+#blank{
+    display: none;
+    height: 88px;
+    width: 40px;
+    background-color: #ffF;
+    position: absolute;
+    right: 18%;
+    top: 41%;
+    rotate: 140deg;
+}
+#box{
+    height: 160px;
+    width: 150px;
+    /* border: 1px solid red; */
+    margin-top: 32%;
+    margin-left: 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+#line1{
+    height: 25px;
+    width: 70%;
+    background-color:#b5b9f071 ;
+    
+}
+#color-1{
+    height: 100%;
+    width: 55%;
+    background-color:#b5b9f0 ;
+}
+#line2{
+    height: 25px;
+    width: 100%;
+    background-color:#b5b9f071;
+}
+#color-2{
+    height: 100%;
+    width: 39%;
+    background-color:rgba(101, 8, 145, 0.61);
+}
+#line3{
+    height: 25px;
+    width: 75%;
+    background-color: #b5b9f071;
+}
+#color-3{
+    height: 100%;
+    width: 54%;
+    background-color:rgba(71, 71, 223, 0.671);
+}
+#line4{
+    height: 25px;
+    width: 60%;
+    background-color:#b5b9f071;
+}
+#color-4{
+    height: 100%;
+    width: 67%;
+    background-color:#535355 ;
+}
+
+/* ----END-SQUARE----------------------------------------------------------------- */
+
+#square-container{
+    /* display: none; */
+height: 180px;
+width: 160px;
+/* border: 2px solid red; */
+position: absolute;
+bottom: 2%;
+left: 56%;
+display: flex;
+flex-wrap: wrap;
+/* justify-content: space-between; */
+}
+#sqr-1{
+    height: 75px;
+    width: 75px;
+    background-color:#70757F;
+    border-radius: 10px;
+}
+#border{
+    height: 70%;
+    width: 70%;
+    border-radius: 50%;
+    border:2px solid white ;
+    margin-top: 11px;
+    margin-left: 10px;
+    i{
+        color: white;
+        font-size: 40px;
+        margin-top: 5px;
+    }
+}
+#sqr-2{
+    height: 75px;
+    width: 75px;
+    background-color:#a183e7d8;
+    border-radius: 10px;
+}
+#sqr-3{
+    height: 75px;
+    width: 75px;
+    background-color:#6775f2cc;
+    border-radius: 10px;
+}
+#sqr-4{
+    height: 75px;
+    width: 75px;
+    background-color:#CCD1FA;
+    border-radius: 10px;
+}
+
+/* ----LOCATION------------------------------------------------------------------------------ */
+
+#location img{
+    height: 100px;
+    position: absolute;
+    left: 3%;
+    top: 38%;
+}
+
+/* ------LAYER--3--------------------------------------------------------------------------------- */
+
+#layer-3 img{
+    height: 200px;
+    width: 160px;
+ position: absolute;
+ left: 3%;
+ top: 2%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
