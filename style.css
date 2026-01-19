@@ -164,8 +164,10 @@ body{
     background-color: #ffF;
     position: absolute;
     right: 18%;
-    top: 41%;
+    top: 40%;
     rotate: 140deg;
+    border-radius: 20px 0px 0px 30px;
+    /* border:  1px solid red; */
 }
 #box{
     height: 160px;
